@@ -1,0 +1,9 @@
+Manufacturer=KEMET
+PartNumber=C1206C103FAGECAUTO
+PartCategory=Capacitor
+PackageCategory=Capacitor Chip Non-polarised
+PinCount=2
+Version=2.1
+Released=2024-07-18 03:28:49
+Downloaded=2025-03-19 03:32:27
+3D=Y

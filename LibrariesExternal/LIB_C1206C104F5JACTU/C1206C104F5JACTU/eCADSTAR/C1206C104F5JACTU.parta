@@ -1,0 +1,65 @@
+(Japanese_coding: sjis)
+(function "ECS_1264693"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-06-05-01:00:00)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "C1206C104F5JACTU")
+)
+
+
+(pinAssign "ECS_1264693"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-06-05-01:00:00)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_1264693")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "C1206C104F5JACTU")
+)
+
+
+(part "C1206C104F5JACTU"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-06-05-01:00:00)
+    (utime 2023-03-07-16:10:32)
+    (packageRef "C1206C104F5JACTU")
+    (pinAssignRef "ECS_1264693")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "C")
+    (property "description" "SMD Comm U2J, Ceramic, 0.1 uF, 1%, 50 VDC, 125 VDC, 125C, -55C, U2J, SMD, MLCC, Ultra-Stable, Low Loss, Class I, 0.1 % , 10 GOhms, 30 mg, 1206, 3.2mm, 1.6mm, 1.2mm, 0.5mm, 2500, 78  Weeks, 90")
+    (property "Mouser_Part_Number" "80-C1206C104F5J")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C1206C104F5JACTU?qs=Xowbq3obBahEEZoBs31raw%3D%3D")
+    (property "Manufacturer_Name" "KEMET")
+    (property "Manufacturer_Part_Number" "C1206C104F5JACTU")
+    (property "Datasheet_Link" "https://content.kemet.com/datasheets/KEM_C1086_U2J.pdf")
+)
+
+

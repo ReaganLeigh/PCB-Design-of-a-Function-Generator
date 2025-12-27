@@ -1,0 +1,9 @@
+Manufacturer=onsemi
+PartNumber=2N3906TFR
+PartCategory=Transistor BJT PNP
+PackageCategory=Other
+PinCount=3
+Version=2.1
+Released=2018-12-11 09:47:50
+Downloaded=2025-03-19 03:24:25
+3D=Y

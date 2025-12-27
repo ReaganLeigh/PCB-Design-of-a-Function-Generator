@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TNPW120610K0BEEN
+D RESISTOR, 1206 10K Ohms +/-0.1% 0.25 W
+K
+F http://componentsearchengine.com/Datasheets/1/TNPW120610K0BEEN.pdf
+$ENDCMP
+#
+#End Doc Library

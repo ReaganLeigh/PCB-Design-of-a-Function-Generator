@@ -1,0 +1,16 @@
+.RGV3216P-3004-B-T1 :1 ;Thin Film Resistors - SMD Thin Film Chip Resistors 1206 size, 700V, 0.25W, 3.0M ohm, 0.1%, 25ppm AEC Q200
+RESC3216X55N
+*STM R
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN RGV3216P-3004-B-T1
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Manufacturer_Name (Susumu)
+~!Manufacturer_Part_Number (RGV3216P-3004-B-T1)
+~!Link Datasheet (https://www.mouser.in/datasheet/2/392/n_catalog_partition39_en-1919331.pdf)
+~!Height (0.55mm)
+~!3D_Model (RGV3216P-3004-B-T1)
+RGV3216P-3004-B-T1
+1.1!U 2.1!U 

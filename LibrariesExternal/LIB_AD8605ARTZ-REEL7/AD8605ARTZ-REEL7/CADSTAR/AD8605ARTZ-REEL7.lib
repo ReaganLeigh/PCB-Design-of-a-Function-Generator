@@ -1,0 +1,16 @@
+.AD8605ARTZ-REEL7 :1 ;Operational Amplifiers
+SOT95P280X145-5N
+*STM IC
+*NGS
+*PLB 1="OUT" 2="V-" 3="+IN" 4="-IN" 5="V+"
+*MXP 5
+*DFN AD8605ARTZ-REEL7
+~!Mouser Part Number (584-AD8605ARTZ-R7)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Analog-Devices/AD8605ARTZ-REEL7?qs=%2FtpEQrCGXCy1BQTrX2ofig%3D%3D)
+~!Manufacturer_Name (Analog Devices)
+~!Manufacturer_Part_Number (AD8605ARTZ-REEL7)
+~!Link Datasheet (-)
+~!Height (1.45mm)
+~!3D_Model (AD8605ARTZ-REEL7)
+AD8605ARTZ-REEL7
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 

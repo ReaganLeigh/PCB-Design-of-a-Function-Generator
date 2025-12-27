@@ -1,0 +1,16 @@
+.TNPW1206100KBEEN :1 ;100 kOhms +/-0.1% 0.52W Chip Resistor 1206 (3216 Metric) Anti-Sulfur, Automotive AEC-Q200, Moisture Resistant Thin Film
+RESC3216X65N
+*STM R
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN TNPW1206100KBEEN
+~!Mouser Part Number (71-TNPW1206100KBEEN)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Vishay-Dale/TNPW1206100KBEEN?qs=3e%2FgEgHITqBK4hQqJMWZuQ%3D%3D)
+~!Manufacturer_Name (Vishay)
+~!Manufacturer_Part_Number (TNPW1206100KBEEN)
+~!Link Datasheet (https://www.vishay.com/docs/28758/tnpw_e3.pdf)
+~!Height (0.65mm)
+~!3D_Model (TNPW1206100KBEEN)
+TNPW1206100KBEEN
+1.1!U 2.1!U 

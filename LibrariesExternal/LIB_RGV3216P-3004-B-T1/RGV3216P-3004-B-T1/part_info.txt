@@ -1,0 +1,9 @@
+Manufacturer=Susumu
+PartNumber=RGV3216P-3004-B-T1
+PartCategory=Resistor
+PackageCategory=Resistor Chip
+PinCount=2
+Version=1.1
+Released=2023-12-05 09:53:40
+Downloaded=2025-03-19 03:27:50
+3D=Y

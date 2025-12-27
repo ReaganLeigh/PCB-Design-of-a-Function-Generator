@@ -1,0 +1,16 @@
+.C1206C104F5JACTU :1 ;SMD Comm U2J, Ceramic, 0.1 uF, 1%, 50 VDC, 125 VDC, 125C, -55C, U2J, SMD, MLCC, Ultra-Stable, Low Loss, Class I, 0.1 % , 10 GOhms, 30 mg, 1206, 3.2mm, 1.6mm, 1.2mm, 0.5mm, 2500, 78  Weeks, 90
+C1206
+*STM C
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN C1206C104F5JACTU
+~!Mouser Part Number (80-C1206C104F5J)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/KEMET/C1206C104F5JACTU?qs=Xowbq3obBahEEZoBs31raw%3D%3D)
+~!Manufacturer_Name (KEMET)
+~!Manufacturer_Part_Number (C1206C104F5JACTU)
+~!Link Datasheet (https://content.kemet.com/datasheets/KEM_C1086_U2J.pdf)
+~!Height (-)
+~!3D_Model (C1206C104F5JACTU)
+C1206C104F5JACTU
+1.1!U 2.1!U 

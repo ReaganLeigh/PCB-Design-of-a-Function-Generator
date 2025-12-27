@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "C1206C103FAGECAUTO"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2024-07-18-03:28:49)
+    (mountForm default
+        (footprintRef "CAPC3216X100N")
+        (spec "System")
+    )
+)

@@ -1,0 +1,9 @@
+Manufacturer=KEMET
+PartNumber=C1206C912FCTACTU
+PartCategory=Capacitor
+PackageCategory=Capacitor Chip Non-polarised
+PinCount=2
+Version=1.1
+Released=2025-03-19 04:06:26
+Downloaded=2025-03-19 12:01:46
+3D=Y

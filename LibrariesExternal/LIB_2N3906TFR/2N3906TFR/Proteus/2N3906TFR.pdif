@@ -1,0 +1,146 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "2N3906TFR"
+   (description "These Devices are Pb-Free, Halogen Free/BFR Free and are RoHS Compliant")
+   (family "TRX")
+   (package "BC33740TA")
+   (attribute "Datasheet Link" "https://www.onsemi.com/pub/Collateral/2N3906-D.pdf")
+   (attribute "Mouser Part Number" "512-2N3906TFR")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/2N3906TFR?qs=boolZQcrQpyPre15mjFc7Q%3D%3D")
+   (attribute "Manufacturer_Name" "onsemi")
+   (attribute "Manufacturer_Part_Number" "2N3906TFR")
+   (gate
+    (symbol "2N3906TFR")
+    (pin "B" 2 PS)
+    (pin "E" 1 PS)
+    (pin "C" 3 PS)
+   )
+  )
+  (symbol "2N3906TFR"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (circle (pt 400 150) (pt 300 -150))
+   )
+   (graphic
+    (stroke 20)
+    (path (pt 300 100) (pt 300 -100))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 300 50) (pt 400 150))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 300 -50) (pt 400 -150))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 400 -150) (pt 400 -200))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 400 150) (pt 400 200))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 100 0) (pt 300 0))
+   )
+   (graphic
+    (stroke 10)
+    (path (closed true) (pt 380 -110) (pt 360 -130) (pt 340 -90) (pt 380 -110))
+   )
+   (terminal
+    (body (symbol "PINSHORT") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 0 -20) (rot 0) (just TOP LEFT) (visible false))
+    (number (pt 0 20) (rot 0) (just BOTTOM LEFT) (visible true)))
+   (terminal
+    (body (symbol "PINSHORT") (pt 400 -300) (rot 90) (mir 0) (visible true))
+    (name (pt 0 -20) (rot 90) (just TOP RIGHT) (visible false))
+    (number (pt 0 20) (rot 90) (just TOP LEFT) (visible true)))
+   (terminal
+    (body (symbol "PINSHORT") (pt 400 300) (rot 90) (mir X) (visible true))
+    (name (pt 0 -20) (rot 90) (just TOP RIGHT) (visible false))
+    (number (pt 0 20) (rot 90) (just TOP LEFT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "BC33740TA"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -1.48 1.81)
+      (pt 3.28 1.81)
+      (pt 3.28 -1.81)
+      (pt -1.48 -1.81)
+      (pt -1.48 1.81))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -4.5 2.81)
+      (pt 5.247 2.81)
+      (pt 5.247 -2.81)
+      (pt -4.5 -2.81)
+      (pt -4.5 2.81))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -1.48 -1.81)
+      (pt 3.28 -1.81))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -1.48 0.915)
+      (pt -1.48 1.81)
+      (pt 3.28 1.81)
+      (pt 3.28 0.915))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -3.4 -0.585)
+      (arc (pt -3.400 -0.585) (pt -3.500 -0.585) (pt -3.300 -0.385) (start -180.0) (sweep -90.0))
+      (pt -3.4 -0.385)
+      (arc (pt -3.400 -0.385) (pt -3.500 -0.585) (pt -3.300 -0.385) (start -180.0) (sweep 90.0))
+      (pt -3.4 -0.585))))
+   (leg 1 (pt -1.700 -0.585) (padstack 0))
+   (leg 2 (pt 0.900 -0.585) (padstack 0))
+   (leg 3 (pt 3.500 -0.585) (padstack 0))
+   (padstack 0
+    (hole 0.96)
+    (plated true)
+    (pad (layer TCOP) (round 1.493))
+    (pad (layer INNER) (round 1.493))
+    (pad (layer BCOP) (round 1.493))
+   )
+   (model "2N3906TFR.stp"
+    (euler 180 0 0)
+    (offset 0.949999988079071 -0.7699999809265137 6.329999923706055)
+   )
+  )
+ )
+)

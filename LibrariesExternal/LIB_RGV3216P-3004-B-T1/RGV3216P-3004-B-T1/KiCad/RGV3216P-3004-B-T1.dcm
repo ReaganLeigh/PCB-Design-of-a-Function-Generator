@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP RGV3216P-3004-B-T1
+D Thin Film Resistors - SMD Thin Film Chip Resistors 1206 size, 700V, 0.25W, 3.0M ohm, 0.1%, 25ppm AEC Q200
+K
+F https://www.mouser.in/datasheet/2/392/n_catalog_partition39_en-1919331.pdf
+$ENDCMP
+#
+#End Doc Library

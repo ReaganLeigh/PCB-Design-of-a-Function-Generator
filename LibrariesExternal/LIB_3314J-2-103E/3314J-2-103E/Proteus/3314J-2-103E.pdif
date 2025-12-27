@@ -1,0 +1,120 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "3314J-2-103E"
+   (description "10k SMD Trimmer Potentiometer 0.25W Top Adjust Bourns 3314 Series")
+   (family "ANA")
+   (package "3314J2102E")
+   (attribute "Datasheet Link" "https://componentsearchengine.com/Datasheets/1/3314J-2-102E.pdf")
+   (attribute "Geometry.Height" "2.55mm")
+   (attribute "Mouser Part Number" "652-3314J-2-103E")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/3314J-2-103E?qs=eZFUMUGMTB7dPQMBqmZxfA%3D%3D")
+   (attribute "Manufacturer_Name" "Bourns")
+   (attribute "Manufacturer_Part_Number" "3314J-2-103E")
+   (gate
+    (symbol "3314J-2-103E")
+    (pin "CCW" 1 PS)
+    (pin "WIPER" 2 PS)
+    (pin "CW" 3 PS)
+   )
+  )
+  (symbol "3314J-2-103E"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 900 100) (pt 900 -200) (pt 200 -200) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1100 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "3314J2102E"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -2.25 2.25)
+      (pt 2.25 2.25)
+      (pt 2.25 -2.25)
+      (pt -2.25 -2.25)
+      (pt -2.25 2.25))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -3.25 4)
+      (pt 3.25 4)
+      (pt 3.25 -4.55)
+      (pt -3.25 -4.55)
+      (pt -3.25 4))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -1.5 2.25)
+      (pt -2.25 2.25)
+      (pt -2.25 -2.25))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt 1.5 2.25)
+      (pt 2.25 2.25)
+      (pt 2.25 -2.25))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt 1.5 -3.5)
+      (arc (pt 1.500 -3.500) (pt 1.500 -3.550) (pt 1.600 -3.450) (start 180.0) (sweep 180.0))
+      (pt 1.6 -3.5)
+      (arc (pt 1.600 -3.500) (pt 1.500 -3.550) (pt 1.600 -3.450) (start 180.0) (sweep .0))
+      (pt 1.5 -3.5))))
+   (leg 1 (pt 1.150 -2.000) (padstack 0))
+   (leg 2 (pt 0.000 2.000) (padstack 2))
+   (leg 3 (pt -1.150 -2.000) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 1.300 2.000 0 0 90.000))
+   )
+   (padstack 2
+    (plated false)
+    (pad (layer TCOP) (rectf 2.000 2.000 0 0 90.000))
+   )
+   (model "3314J-2-103E.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

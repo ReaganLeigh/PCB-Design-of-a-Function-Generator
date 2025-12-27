@@ -1,0 +1,16 @@
+.C1206C224F3JACTU :1 ;SMD Comm U2J, Ceramic, 0.22 uF, 1%, 25 VDC, 62.5 VDC, 125C, -55C, U2J, SMD, MLCC, Ultra-Stable, Low Loss, Class I, 0.1 % , 4.5455 GOhms, 36 mg, 1206, 3.2mm, 1.6mm, 1.6mm, 0.5mm, 2000, 78  Weeks, 90
+C1206
+*STM C
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN C1206C224F3JACTU
+~!Mouser Part Number (80-C1206C224F3J)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/KEMET/C1206C224F3JACTU/?qs=Xowbq3obBahumBwkF5hbFQ%3D%3D)
+~!Manufacturer_Name (KEMET)
+~!Manufacturer_Part_Number (C1206C224F3JACTU)
+~!Link Datasheet (https://content.kemet.com/datasheets/KEM_C1086_U2J.pdf)
+~!Height (-)
+~!3D_Model (C1206C224F3JACTU)
+C1206C224F3JACTU
+1.1!U 2.1!U 

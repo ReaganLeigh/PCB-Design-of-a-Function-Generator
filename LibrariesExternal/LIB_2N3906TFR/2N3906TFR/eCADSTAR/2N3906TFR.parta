@@ -1,0 +1,69 @@
+(Japanese_coding: sjis)
+(function "ECS_977681"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-12-11-09:47:50)
+    (utime 2025-01-22-16:53:39)
+    (interface
+        (port "1" (symbPinId 2) (portType INOUT))
+        (port "2" (symbPinId 1) (portType INOUT))
+        (port "3" (symbPinId 3) (portType INOUT))
+    )
+    (property "symbolName" "2N3906TFR")
+)
+
+
+(pinAssign "ECS_977681"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-12-11-09:47:50)
+    (utime 2025-01-22-16:53:39)
+    (interface
+        (port "1" (symbPinId 2) (portName "E") (portType INOUT))
+        (port "2" (symbPinId 1) (portName "B") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "C") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_977681")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+                (port "3" (match "3"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "2N3906TFR")
+)
+
+
+(part "2N3906TFR"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2018-12-11-09:47:50)
+    (utime 2025-01-22-16:53:39)
+    (packageRef "2N3906TFR")
+    (pinAssignRef "ECS_977681")
+    (interface
+        (port "1" (symbPinId 2) (portName "E") (portType INOUT))
+        (port "2" (symbPinId 1) (portName "B") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "C") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "Q")
+    (property "description" "These Devices are Pb-Free, Halogen Free/BFR Free and are RoHS Compliant")
+    (property "Mouser_Part_Number" "512-2N3906TFR")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/2N3906TFR?qs=boolZQcrQpyPre15mjFc7Q%3D%3D")
+    (property "Manufacturer_Name" "onsemi")
+    (property "Manufacturer_Part_Number" "2N3906TFR")
+    (property "Datasheet_Link" "https://www.onsemi.com/pub/Collateral/2N3906-D.pdf")
+)
+
+

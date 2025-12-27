@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP C1206C103FAGECAUTO
+D 10000 pF +/-1% 250V Ceramic Capacitor C0G, NP0 1206 (3216 Metric)
+K
+F https://search.kemet.com/component-documentation/download/specsheet/C1206C103FAGECAUTO
+$ENDCMP
+#
+#End Doc Library

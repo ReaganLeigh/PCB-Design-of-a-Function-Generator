@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TNPW1206499RBEEN
+D RESISTOR, 1206 499 Ohms +/-0.1% 0.25 W
+K
+F 
+$ENDCMP
+#
+#End Doc Library

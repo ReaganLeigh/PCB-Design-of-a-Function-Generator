@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--/646157/1581290/2.50/16/3/Switch/-->
+<quadcept_library>
+  <setting unit="mil" />
+  <textstyle name="Default" height="47.244094488189" strokewidth="7.8740157480315" charwidth="47.244094488189" />
+  <textstyle name="Dimension" height="19.6850393700787" strokewidth="0" charwidth="19.6850393700787" />
+  <textstyle name="H127W0635TH00762" height="50" strokewidth="3" charwidth="25" />
+  <textstyle name="H15W15TH02" height="59.0551181102362" strokewidth="7.8740157480315" charwidth="59.0551181102362" />
+  <padstyle name="c126.9_h74" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="29.133858267716">
+    <padshape layer="TOP" shape="round" width="49.960629921259" height="49.960629921259" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="57.834645669291" height="57.834645669291" />
+    <padshape layer="INNER" shape="round" width="49.960629921259" height="49.960629921259" />
+    <padshape layer="BOTTOM" shape="round" width="49.960629921259" height="49.960629921259" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="57.834645669291" height="57.834645669291" />
+  </padstyle>
+  <padstyle name="s126.9_h74" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="29.133858267716">
+    <padshape layer="TOP" shape="square" width="49.960629921259" height="49.960629921259" />
+    <padshape layer="TOP_SOLDER_MASK" shape="square" width="57.834645669291" height="57.834645669291" />
+    <padshape layer="INNER" shape="square" width="49.960629921259" height="49.960629921259" />
+    <padshape layer="BOTTOM" shape="square" width="49.960629921259" height="49.960629921259" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="square" width="57.834645669291" height="57.834645669291" />
+  </padstyle>
+  <footprint name="2068ST" originx="0" originy="0" pickpointx="0" pickpointy="0">
+    <pcbpin number="1" name="1" style="s126.9_h74" originx="0" originy="0" rotation="90" />
+    <pcbpin number="2" name="2" style="c126.9_h74" originx="99.999999999999" originy="0" rotation="90" />
+    <pcbpin number="3" name="3" style="c126.9_h74" originx="200" originy="0" rotation="90" />
+    <pcbpin number="4" name="4" style="c126.9_h74" originx="300" originy="0" rotation="90" />
+    <pcbpin number="5" name="5" style="c126.9_h74" originx="400" originy="0" rotation="90" />
+    <pcbpin number="6" name="6" style="c126.9_h74" originx="499.99999999999" originy="0" rotation="90" />
+    <pcbpin number="7" name="7" style="c126.9_h74" originx="599.99999999999" originy="0" rotation="90" />
+    <pcbpin number="8" name="8" style="c126.9_h74" originx="699.99999999999" originy="0" rotation="90" />
+    <pcbpin number="9" name="9" style="c126.9_h74" originx="699.99999999999" originy="-300" rotation="90" />
+    <pcbpin number="10" name="10" style="c126.9_h74" originx="599.99999999999" originy="-300" rotation="90" />
+    <pcbpin number="11" name="11" style="c126.9_h74" originx="499.99999999999" originy="-300" rotation="90" />
+    <pcbpin number="12" name="12" style="c126.9_h74" originx="400" originy="-300" rotation="90" />
+    <pcbpin number="13" name="13" style="c126.9_h74" originx="300" originy="-300" rotation="90" />
+    <pcbpin number="14" name="14" style="c126.9_h74" originx="200" originy="-300" rotation="90" />
+    <pcbpin number="15" name="15" style="c126.9_h74" originx="99.999999999999" originy="-300" rotation="90" />
+    <pcbpin number="16" name="16" style="c126.9_h74" originx="0" originy="-300" rotation="90" />
+    <line layer="TOP_ASSEMBLY" originx="-94.488188976377" originy="-342.51968503937" endx="791.33858267716" endy="-342.51968503937" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="791.33858267716" originy="-342.51968503937" endx="791.33858267716" endy="42.51968503937" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="791.33858267716" originy="42.51968503937" endx="-94.488188976377" endy="42.51968503937" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-94.488188976377" originy="42.51968503937" endx="-94.488188976377" endy="-342.51968503937" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-94.488188976377" originy="42.51968503937" endx="791.33858267716" endy="42.51968503937" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="791.33858267716" originy="42.51968503937" endx="791.33858267716" endy="-342.51968503937" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="791.33858267716" originy="-342.51968503937" endx="-94.488188976377" endy="-342.51968503937" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="-94.488188976377" originy="-342.51968503937" endx="-94.488188976377" endy="42.51968503937" width="7.8740157480314" />
+    <line layer="TOP_PLACE_BOUND" originx="-133.85826771653" originy="81.889763779527" endx="830.70866141731" endy="81.889763779527" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="830.70866141731" originy="81.889763779527" endx="830.70866141731" endy="-381.88976377952" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="830.70866141731" originy="-381.88976377952" endx="-133.85826771653" endy="-381.88976377952" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="-133.85826771653" originy="-381.88976377952" endx="-133.85826771653" endy="81.889763779527" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="0" originy="66.929133858267" endx="0" endy="66.929133858267" width="7.8740157480314" />
+    <arc layer="TOP_SILKSCREEN" originx="-2.7318479936642E-15" originy="64.960629921259" startangle="90.0" sweepangle="180.0" radius="1.9685039370078" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="0" originy="62.992125984251" endx="0" endy="62.992125984251" width="7.8740157480314" />
+    <arc layer="TOP_SILKSCREEN" originx="-2.7318479936642E-15" originy="64.960629921259" startangle="-90.0" sweepangle="180.0" radius="1.9685039370078" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="0" originy="66.929133858267" endx="0" endy="66.929133858267" width="7.8740157480314" />
+    <arc layer="TOP_SILKSCREEN" originx="-2.7318479936642E-15" originy="64.960629921259" startangle="90.0" sweepangle="180.0" radius="1.9685039370078" width="7.8740157480314" />
+  </footprint>
+  <symbol name="206-8ST" originx="0" originy="0">
+    <line originx="200" originy="100" endx="1000" endy="100" width="0" />
+    <line originx="1000" originy="-800" endx="1000" endy="100" width="0" />
+    <line originx="1000" originy="-800" endx="200" endy="-800" width="0" />
+    <line originx="200" originy="100" endx="200" endy="-800" width="0" />
+    <sympin number="1" originx="1000" originy="0" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="0" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_1" />
+      <text name="pindes" originx="1060" originy="20" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="1" />
+    </sympin>
+    <sympin number="2" originx="1000" originy="-100" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="-100" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_2" />
+      <text name="pindes" originx="1060" originy="-80" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="2" />
+    </sympin>
+    <sympin number="3" originx="1000" originy="-200" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="-200" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_3" />
+      <text name="pindes" originx="1060" originy="-180" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="3" />
+    </sympin>
+    <sympin number="4" originx="1000" originy="-300" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="-300" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_4" />
+      <text name="pindes" originx="1060" originy="-280" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="4" />
+    </sympin>
+    <sympin number="5" originx="1000" originy="-400" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="-400" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_5" />
+      <text name="pindes" originx="1060" originy="-380" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="5" />
+    </sympin>
+    <sympin number="6" originx="1000" originy="-500" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="-500" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_6" />
+      <text name="pindes" originx="1060" originy="-480" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="6" />
+    </sympin>
+    <sympin number="7" originx="1000" originy="-600" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="-600" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_7" />
+      <text name="pindes" originx="1060" originy="-580" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="7" />
+    </sympin>
+    <sympin number="8" originx="1000" originy="-700" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="970" originy="-700" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="NO_8" />
+      <text name="pindes" originx="1060" originy="-680" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="8" />
+    </sympin>
+    <sympin number="9" originx="200" originy="-700" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-700" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_8" />
+      <text name="pindes" originx="140" originy="-680" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="9" />
+    </sympin>
+    <sympin number="10" originx="200" originy="-600" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-600" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_7" />
+      <text name="pindes" originx="140" originy="-580" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="10" />
+    </sympin>
+    <sympin number="11" originx="200" originy="-500" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-500" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_6" />
+      <text name="pindes" originx="140" originy="-480" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="11" />
+    </sympin>
+    <sympin number="12" originx="200" originy="-400" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-400" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_5" />
+      <text name="pindes" originx="140" originy="-380" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="12" />
+    </sympin>
+    <sympin number="13" originx="200" originy="-300" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-300" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_4" />
+      <text name="pindes" originx="140" originy="-280" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="13" />
+    </sympin>
+    <sympin number="14" originx="200" originy="-200" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_3" />
+      <text name="pindes" originx="140" originy="-180" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="14" />
+    </sympin>
+    <sympin number="15" originx="200" originy="-100" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-100" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_2" />
+      <text name="pindes" originx="140" originy="-80" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="15" />
+    </sympin>
+    <sympin number="16" originx="200" originy="0" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="0" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="COM_1" />
+      <text name="pindes" originx="140" originy="20" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="16" />
+    </sympin>
+  </symbol>
+  <component name="206-8ST" designatorprefix="S" height="339.37007874015" footprint="2068ST">
+    <comppin designator="1" sympin="1" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_1" />
+    <comppin designator="2" sympin="2" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_2" />
+    <comppin designator="3" sympin="3" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_3" />
+    <comppin designator="4" sympin="4" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_4" />
+    <comppin designator="5" sympin="5" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_5" />
+    <comppin designator="6" sympin="6" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_6" />
+    <comppin designator="7" sympin="7" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_7" />
+    <comppin designator="8" sympin="8" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="NO_8" />
+    <comppin designator="9" sympin="9" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_8" />
+    <comppin designator="10" sympin="10" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_7" />
+    <comppin designator="11" sympin="11" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_6" />
+    <comppin designator="12" sympin="12" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_5" />
+    <comppin designator="13" sympin="13" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_4" />
+    <comppin designator="14" sympin="14" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_3" />
+    <comppin designator="15" sympin="15" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_2" />
+    <comppin designator="16" sympin="16" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="COM_1" />
+    <attached_symbol gate="1" name="206-8ST" />
+    <pinmap designator="1" footprintpin="1" />
+    <pinmap designator="2" footprintpin="2" />
+    <pinmap designator="3" footprintpin="3" />
+    <pinmap designator="4" footprintpin="4" />
+    <pinmap designator="5" footprintpin="5" />
+    <pinmap designator="6" footprintpin="6" />
+    <pinmap designator="7" footprintpin="7" />
+    <pinmap designator="8" footprintpin="8" />
+    <pinmap designator="9" footprintpin="9" />
+    <pinmap designator="10" footprintpin="10" />
+    <pinmap designator="11" footprintpin="11" />
+    <pinmap designator="12" footprintpin="12" />
+    <pinmap designator="13" footprintpin="13" />
+    <pinmap designator="14" footprintpin="14" />
+    <pinmap designator="15" footprintpin="15" />
+    <pinmap designator="16" footprintpin="16" />
+    <text name="Datasheet" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.ctscorp.com/wp-content/uploads/206.pdf" />
+    <text name="Description" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="DIP Switches / SIP Switches SPST 8 switch sections" />
+    <text name="Mouser Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="774-2068ST" />
+    <text name="Mouser Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.mouser.co.uk/ProductDetail/CTS-Electronic-Components/206-8ST?qs=qNzHFtQhdJ9SMCoqibNbjg%3D%3D" />
+    <text name="Manufacturer_Name" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="CTS" />
+    <text name="Manufacturer_Part_Number" originx="1050" originy="200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="206-8ST" />
+  </component>
+</quadcept_library>

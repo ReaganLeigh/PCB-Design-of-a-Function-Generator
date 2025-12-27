@@ -1,0 +1,65 @@
+(Japanese_coding: sjis)
+(function "ECS_603576"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2017-01-12-11:18:21)
+    (utime 2024-11-15-13:35:08)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "TNPW12061K00BEEN")
+)
+
+
+(pinAssign "ECS_603576"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2017-01-12-11:18:21)
+    (utime 2024-11-15-13:35:08)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_603576")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "TNPW12061K00BEEN")
+)
+
+
+(part "TNPW12061K00BEEN"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2017-01-12-11:18:21)
+    (utime 2024-11-15-13:35:08)
+    (packageRef "TNPW12061K00BEEN")
+    (pinAssignRef "ECS_603576")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "R")
+    (property "description" "RESISTOR, 1206 1K Ohms +/-0.1% 0.25 W")
+    (property "Mouser_Part_Number" "71-TNPW12061K00BEEN")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/TNPW12061K00BEEN?qs=3ijkCHn2jSa8PdAv2uYOLA%3D%3D")
+    (property "Manufacturer_Name" "Vishay")
+    (property "Manufacturer_Part_Number" "TNPW12061K00BEEN")
+    (property "Datasheet_Link" "")
+)
+
+

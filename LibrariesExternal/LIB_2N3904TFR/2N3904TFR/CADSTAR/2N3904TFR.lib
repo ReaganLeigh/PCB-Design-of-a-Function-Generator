@@ -1,0 +1,16 @@
+.2N3904TFR :1 ;Transistor, Fairchild, 2N3904TFR Fairchild 2N3904TFR NPN Bipolar Transistor, 0.2 A, 40 V, 3-Pin TO-92
+TO-92_3L__AMMO_
+*STM Q
+*NGS
+*PLB 1="E" 2="B" 3="C"
+*MXP 3
+*DFN 2N3904TFR
+~!Mouser Part Number (512-2N3904TFR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/2N3904TFR?qs=vLO1xFsx9THvDBmrPVYz9Q%3D%3D)
+~!Manufacturer_Name (onsemi)
+~!Manufacturer_Part_Number (2N3904TFR)
+~!Link Datasheet (https://www.onsemi.com/pub/Collateral/2N3904-D.pdf)
+~!Height (-)
+~!3D_Model (2N3904TFR)
+"2N3904TFR"
+1.1!U 2.1!U 3.1!U 

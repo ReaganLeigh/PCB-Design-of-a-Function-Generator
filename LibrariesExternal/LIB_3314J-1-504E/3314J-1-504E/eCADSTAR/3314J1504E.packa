@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "3314J-1-504E"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2023-04-07-07:16:03)
+    (mountForm default
+        (footprintRef "3314J1504E")
+        (spec "System")
+    )
+)

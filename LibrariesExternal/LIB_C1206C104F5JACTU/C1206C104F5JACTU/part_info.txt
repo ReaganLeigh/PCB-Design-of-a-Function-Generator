@@ -1,0 +1,9 @@
+Manufacturer=KEMET
+PartNumber=C1206C104F5JACTU
+PartCategory=Capacitor
+PackageCategory=Other
+PinCount=2
+Version=4.1
+Released=2018-06-05 01:00:00
+Downloaded=2025-03-19 03:33:52
+3D=Y

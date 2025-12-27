@@ -1,0 +1,9 @@
+Manufacturer=CTS
+PartNumber=206-8ST
+PartCategory=Switch
+PackageCategory=Other
+PinCount=16
+Version=1.4
+Released=2021-12-17 06:03:22
+Downloaded=2025-03-19 14:04:52
+3D=Y

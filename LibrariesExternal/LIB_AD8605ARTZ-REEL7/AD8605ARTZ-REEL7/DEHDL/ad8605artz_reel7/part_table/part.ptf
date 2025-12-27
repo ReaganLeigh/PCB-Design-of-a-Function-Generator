@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'AD8605ARTZ_REEL7'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Analog Devices", "AD8605ARTZ-REEL7" (!) = "", "SOT95P280X145-5N", "SOT23 (5-Pin)", "584-AD8605ARTZ-R7", "https://www.mouser.co.uk/ProductDetail/Analog-Devices/AD8605ARTZ-REEL7?qs=%2FtpEQrCGXCy1BQTrX2ofig%3D%3D", "Operational Amplifiers", "", "1.45 mm"
+END_PART
+
+END.

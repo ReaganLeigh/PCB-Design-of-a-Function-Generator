@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP C1206C912FCTACTU
+D 9100 pF +/-1% 500V Ceramic Capacitor X8G 1206 (3216 Metric)
+K
+F https://content.kemet.com/datasheets/KEM_C1112_X8G_HV_HT_SMD.pdf
+$ENDCMP
+#
+#End Doc Library

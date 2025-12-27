@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "TNPW1206100KBEEN"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2024-11-07-06:04:58)
+    (mountForm default
+        (footprintRef "RESC3216X65N")
+        (spec "System")
+    )
+)

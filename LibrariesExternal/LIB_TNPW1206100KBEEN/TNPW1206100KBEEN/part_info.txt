@@ -1,0 +1,9 @@
+Manufacturer=Vishay
+PartNumber=TNPW1206100KBEEN
+PartCategory=Resistor
+PackageCategory=Resistor Chip
+PinCount=2
+Version=1.1
+Released=2025-03-19 02:12:08
+Downloaded=2025-03-19 03:25:50
+3D=Y

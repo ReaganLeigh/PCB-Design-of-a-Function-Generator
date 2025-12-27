@@ -1,0 +1,9 @@
+Manufacturer=Bourns
+PartNumber=3314J-1-504E
+PartCategory=Variable Resistor
+PackageCategory=Other
+PinCount=3
+Version=1.4
+Released=2023-04-07 07:16:03
+Downloaded=2025-03-19 03:37:05
+3D=Y

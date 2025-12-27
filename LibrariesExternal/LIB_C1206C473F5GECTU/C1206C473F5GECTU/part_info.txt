@@ -1,0 +1,9 @@
+Manufacturer=KEMET
+PartNumber=C1206C473F5GECTU
+PartCategory=Capacitor
+PackageCategory=Other
+PinCount=2
+Version=3.1
+Released=2020-03-26 15:30:50
+Downloaded=2025-03-19 03:51:08
+3D=Y

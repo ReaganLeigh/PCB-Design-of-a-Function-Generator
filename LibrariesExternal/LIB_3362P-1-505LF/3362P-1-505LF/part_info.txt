@@ -1,0 +1,9 @@
+Manufacturer=Bourns
+PartNumber=3362P-1-505LF
+PartCategory=Variable Resistor
+PackageCategory=Other
+PinCount=3
+Version=1.2
+Released=2019-11-25 11:17:24
+Downloaded=2025-03-19 18:09:37
+3D=Y

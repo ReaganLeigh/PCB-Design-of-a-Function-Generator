@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '206_8ST'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "CTS", "206-8ST" (!) = "", "2068ST", "Other", "774-2068ST", "https://www.mouser.co.uk/ProductDetail/CTS-Electronic-Components/206-8ST?qs=qNzHFtQhdJ9SMCoqibNbjg%3D%3D", "DIP Switches / SIP Switches SPST 8 switch sections", "https://www.ctscorp.com/wp-content/uploads/206.pdf", "8.62 mm"
+END_PART
+
+END.

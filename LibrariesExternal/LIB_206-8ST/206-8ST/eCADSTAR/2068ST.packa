@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "206-8ST"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2021-12-17-06:03:22)
+    (mountForm default
+        (footprintRef "2068ST")
+        (spec "System")
+    )
+)

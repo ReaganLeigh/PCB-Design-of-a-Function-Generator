@@ -1,0 +1,16 @@
+.MCA1206MD5004BP500 :1 ;Precision Thin Film Chip Resistors
+RESC3216X65N
+*STM R
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN MCA1206MD5004BP500
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Manufacturer_Name (Vishay)
+~!Manufacturer_Part_Number (MCA1206MD5004BP500)
+~!Link Datasheet (https://www.vishay.com/docs/28700/mcx0x0xpre.pdf)
+~!Height (0.65mm)
+~!3D_Model (MCA1206MD5004BP500)
+MCA1206MD5004BP500
+1.1!U 2.1!U 

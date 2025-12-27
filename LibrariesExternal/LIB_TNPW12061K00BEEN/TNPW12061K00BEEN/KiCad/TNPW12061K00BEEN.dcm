@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TNPW12061K00BEEN
+D RESISTOR, 1206 1K Ohms +/-0.1% 0.25 W
+K
+F 
+$ENDCMP
+#
+#End Doc Library

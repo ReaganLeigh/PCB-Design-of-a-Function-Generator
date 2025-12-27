@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "3314J1504E"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "3314J1504E")
+        (spec "default")
+    )
+)

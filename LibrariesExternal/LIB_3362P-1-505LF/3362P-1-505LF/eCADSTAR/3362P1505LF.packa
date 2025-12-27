@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "3362P-1-505LF"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-11-25-11:17:24)
+    (mountForm default
+        (footprintRef "3362P1505LF")
+        (spec "System")
+    )
+)

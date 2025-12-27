@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'RGV3216P_3004_B_T1'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Susumu", "RGV3216P-3004-B-T1" (!) = "", "RESC3216X55N", "Resistor Chip", "", "", "Thin Film Resistors - SMD Thin Film Chip Resistors 1206 size, 700V, 0.25W, 3.0M ohm, 0.1%, 25ppm AEC Q200", "https://www.mouser.in/datasheet/2/392/n_catalog_partition39_en-1919331.pdf", "0.55 mm"
+END_PART
+
+END.

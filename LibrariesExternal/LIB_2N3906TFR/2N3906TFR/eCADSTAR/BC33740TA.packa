@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "2N3906TFR"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2018-07-23-10:02:42)
+    (mountForm default
+        (footprintRef "BC33740TA")
+        (spec "System")
+    )
+)

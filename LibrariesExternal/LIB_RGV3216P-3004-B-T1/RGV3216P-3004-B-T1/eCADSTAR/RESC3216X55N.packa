@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "RGV3216P-3004-B-T1"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2023-12-05-09:53:40)
+    (mountForm default
+        (footprintRef "RESC3216X55N")
+        (spec "System")
+    )
+)

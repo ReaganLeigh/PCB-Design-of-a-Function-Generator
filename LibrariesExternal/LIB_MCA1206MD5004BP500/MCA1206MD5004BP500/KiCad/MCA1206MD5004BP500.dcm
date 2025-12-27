@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MCA1206MD5004BP500
+D Precision Thin Film Chip Resistors
+K
+F https://www.vishay.com/docs/28700/mcx0x0xpre.pdf
+$ENDCMP
+#
+#End Doc Library

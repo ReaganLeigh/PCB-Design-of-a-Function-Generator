@@ -1,0 +1,66 @@
+(Japanese_coding: sjis)
+(function "ECS_404249"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-03-19-02:12:08)
+    (utime 2025-03-19-02:12:08)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "TNPW1206100KBEEN")
+)
+
+
+(pinAssign "ECS_404249"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-03-19-02:12:08)
+    (utime 2025-03-19-02:12:08)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_404249")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "TNPW1206100KBEEN")
+)
+
+
+(part "TNPW1206100KBEEN"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-03-19-02:12:08)
+    (utime 2025-03-19-02:12:08)
+    (packageRef "TNPW1206100KBEEN")
+    (pinAssignRef "ECS_404249")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "R")
+    (property "description" "100 kOhms +/-0.1% 0.52W Chip Resistor 1206 (3216 Metric) Anti-Sulfur, Automotive AEC-Q200, Moisture Resistant Thin Film")
+    (property "Mouser_Part_Number" "71-TNPW1206100KBEEN")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/TNPW1206100KBEEN?qs=3e%2FgEgHITqBK4hQqJMWZuQ%3D%3D")
+    (property "Manufacturer_Name" "Vishay")
+    (property "Manufacturer_Part_Number" "TNPW1206100KBEEN")
+    (property "Datasheet_Link" "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+    (property "compAreaTopHeight" 0.65)
+)
+
+

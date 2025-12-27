@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "MCA1206MD5004BP500"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2024-06-22-10:36:16)
+    (mountForm default
+        (footprintRef "RESC3216X65N")
+        (spec "System")
+    )
+)

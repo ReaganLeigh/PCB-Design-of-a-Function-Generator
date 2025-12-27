@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 3314J-1-504E
+D 500k SMD Trimmer Potentiometer 0.25W Top Adjust Bourns 3314J Series
+K
+F https://www.bourns.com/docs/Product-Datasheets/3314.pdf
+$ENDCMP
+#
+#End Doc Library

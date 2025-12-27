@@ -1,0 +1,9 @@
+Manufacturer=KEMET
+PartNumber=C1210C512F1HACTU
+PartCategory=Capacitor
+PackageCategory=Other
+PinCount=2
+Version=3.1
+Released=2022-03-28 12:49:19
+Downloaded=2025-03-19 03:52:47
+3D=Y

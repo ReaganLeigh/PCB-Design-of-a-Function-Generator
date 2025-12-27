@@ -1,0 +1,9 @@
+Manufacturer=KEMET
+PartNumber=C1206C392F5GACTU
+PartCategory=Capacitor
+PackageCategory=Other
+PinCount=2
+Version=3.1
+Released=2020-04-21 10:37:15
+Downloaded=2025-03-19 03:33:08
+3D=Y

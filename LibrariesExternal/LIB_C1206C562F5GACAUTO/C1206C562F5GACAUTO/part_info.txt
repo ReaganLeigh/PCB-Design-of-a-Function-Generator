@@ -1,0 +1,9 @@
+Manufacturer=KEMET
+PartNumber=C1206C562F5GACAUTO
+PartCategory=Capacitor
+PackageCategory=Other
+PinCount=2
+Version=3.1
+Released=2017-08-30 16:59:28
+Downloaded=2025-03-19 03:33:24
+3D=Y

@@ -1,0 +1,9 @@
+Manufacturer=Vishay
+PartNumber=TNPW120620K0BEEN
+PartCategory=Resistor
+PackageCategory=Other
+PinCount=2
+Version=2.1
+Released=2017-01-12 11:18:21
+Downloaded=2025-03-19 03:26:12
+3D=Y

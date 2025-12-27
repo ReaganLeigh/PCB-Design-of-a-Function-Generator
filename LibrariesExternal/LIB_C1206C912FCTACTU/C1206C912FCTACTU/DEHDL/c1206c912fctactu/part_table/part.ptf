@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'C1206C912FCTACTU'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "KEMET", "C1206C912FCTACTU" (!) = "", "CAPC3216X175N", "Capacitor Chip Non-polarised", "80-C1206C912FCTACTU", "https://www.mouser.co.uk/ProductDetail/KEMET/C1206C912FCTACTU?qs=Wj%2FVkw3K%252BMD6RpyN%252BnI%2F2Q%3D%3D", "", "", "9100 pF +/-1% 500V Ceramic Capacitor X8G 1206 (3216 Metric)", "https://content.kemet.com/datasheets/KEM_C1112_X8G_HV_HT_SMD.pdf", "1.75 mm"
+END_PART
+
+END.

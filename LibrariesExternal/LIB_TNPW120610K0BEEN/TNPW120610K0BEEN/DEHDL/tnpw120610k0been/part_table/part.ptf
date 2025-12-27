@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'TNPW120610K0BEEN'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "Vishay", "TNPW120610K0BEEN" (!) = "", "RESC3216X71N", "Other", "71-TNPW120610K0BEEN", "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/TNPW120610K0BEEN?qs=3e%2FgEgHITqAuYKwrQ4%252BcRw%3D%3D", "RESISTOR, 1206 10K Ohms +/-0.1% 0.25 W", "http://componentsearchengine.com/Datasheets/1/TNPW120610K0BEEN.pdf"
+END_PART
+
+END.

@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "TO-92_3L__AMMO_"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "TO-92_3L__AMMO_")
+        (spec "default")
+    )
+)

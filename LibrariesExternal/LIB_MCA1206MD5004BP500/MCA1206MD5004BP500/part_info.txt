@@ -1,0 +1,9 @@
+Manufacturer=Vishay
+PartNumber=MCA1206MD5004BP500
+PartCategory=Resistor
+PackageCategory=Resistor Chip
+PinCount=2
+Version=1.1
+Released=2024-06-22 10:36:16
+Downloaded=2025-03-19 03:20:06
+3D=Y

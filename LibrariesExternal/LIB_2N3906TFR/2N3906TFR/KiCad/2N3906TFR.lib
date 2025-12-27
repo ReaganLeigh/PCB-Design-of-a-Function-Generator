@@ -1,0 +1,31 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model 2N3906TFR
+#/977681/1581290/2.50/3/2/Transistor BJT PNP
+DEF 2N3906TFR Q 0 30 Y Y 1 F N
+F0 "Q" 550 50 50 H V L CNN
+F1 "2N3906TFR" 550 -50 50 H V L CNN
+F2 "BC33740TA" 550 -150 50 H I L CNN
+F3 "https://www.onsemi.com/pub/Collateral/2N3906-D.pdf" 550 -250 50 H I L CNN
+F4 "These Devices are Pb-Free, Halogen Free/BFR Free and are RoHS Compliant" 550 -350 50 H I L CNN "Description"
+F5 "" 550 -450 50 H I L CNN "Height"
+F6 "512-2N3906TFR" 550 -550 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/2N3906TFR?qs=boolZQcrQpyPre15mjFc7Q%3D%3D" 550 -650 50 H I L CNN "Mouser Price/Stock"
+F8 "onsemi" 550 -750 50 H I L CNN "Manufacturer_Name"
+F9 "2N3906TFR" 550 -850 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X ~ 2 0 0 100 R 50 50 0 0 P
+X ~ 1 400 -300 100 U 50 50 0 0 P
+X ~ 3 400 300 100 D 50 50 0 0 P
+P 2 0 1 20 300 100 300 -100 N
+P 2 0 1 6 300 50 400 150 N
+P 2 0 1 6 300 -50 400 -150 N
+P 2 0 1 6 400 -150 400 -200 N
+P 2 0 1 6 400 150 400 200 N
+P 2 0 1 6 100 0 300 0 N
+C 350 0 158 0 1 10 N
+P 4 0 1 10 380 -110 360 -130 340 -90 380 -110 F
+ENDDRAW
+ENDDEF
+#
+#End Library

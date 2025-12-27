@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "BC33740TA"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "BC33740TA")
+        (spec "default")
+    )
+)

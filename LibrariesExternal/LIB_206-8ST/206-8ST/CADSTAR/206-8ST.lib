@@ -1,0 +1,16 @@
+.206-8ST :1 ;DIP Switches / SIP Switches SPST 8 switch sections
+"2068ST"
+*STM S
+*NGS
+*PLB 1="NO_1" 2="NO_2" 3="NO_3" 4="NO_4" 5="NO_5" 6="NO_6" 7="NO_7" 8="NO_8" 9="COM_8" 10="COM_7" 11="COM_6" 12="COM_5" 13="COM_4" 14="COM_3" 15="COM_2" 16="COM_1"
+*MXP 16
+*DFN 206-8ST
+~!Mouser Part Number (774-2068ST)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/CTS-Electronic-Components/206-8ST?qs=qNzHFtQhdJ9SMCoqibNbjg%3D%3D)
+~!Manufacturer_Name (CTS)
+~!Manufacturer_Part_Number (206-8ST)
+~!Link Datasheet (https://www.ctscorp.com/wp-content/uploads/206.pdf)
+~!Height (8.62mm)
+~!3D_Model (206-8ST)
+"206-8ST"
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 13.1!U 14.1!U 15.1!U 16.1!U 

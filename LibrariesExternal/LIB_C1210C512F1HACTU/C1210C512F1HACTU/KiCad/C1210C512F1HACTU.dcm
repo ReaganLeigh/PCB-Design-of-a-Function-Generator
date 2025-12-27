@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP C1210C512F1HACTU
+D SMD Comm X8R HT150C, Ceramic, 5100 pF, 1%, 100 VDC, 250 VDC, 150C, -55C, X8R, SMD, MLCC, High Temperature, Ultra-Stable, 2.5 % , 100 GOhms, 65 mg, 1210, 3.2mm, 2.5mm, 1.25mm, 0.5mm, 2500, 78  Weeks
+K
+F https://content.kemet.com/datasheets/KEM_C1007_X8R_ULTRA_150C_SMD.pdf
+$ENDCMP
+#
+#End Doc Library

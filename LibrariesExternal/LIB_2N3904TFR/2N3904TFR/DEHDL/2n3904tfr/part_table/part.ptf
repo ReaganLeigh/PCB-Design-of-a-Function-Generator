@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '2N3904TFR'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "onsemi", "2N3904TFR" (!) = "", "TO-92_3L_(AMMO)", "Other", "512-2N3904TFR", "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/2N3904TFR?qs=vLO1xFsx9THvDBmrPVYz9Q%3D%3D", "Transistor, Fairchild, 2N3904TFR Fairchild 2N3904TFR NPN Bipolar Transistor, 0.2 A, 40 V, 3-Pin TO-92", "https://www.onsemi.com/pub/Collateral/2N3904-D.pdf"
+END_PART
+
+END.

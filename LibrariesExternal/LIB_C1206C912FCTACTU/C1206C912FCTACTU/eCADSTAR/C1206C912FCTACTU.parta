@@ -1,0 +1,68 @@
+(Japanese_coding: sjis)
+(function "ECS_18500220"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-03-19-04:06:26)
+    (utime 2025-03-19-04:06:26)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "C1206C912FCTACTU")
+)
+
+
+(pinAssign "ECS_18500220"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-03-19-04:06:26)
+    (utime 2025-03-19-04:06:26)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_18500220")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "C1206C912FCTACTU")
+)
+
+
+(part "C1206C912FCTACTU"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-03-19-04:06:26)
+    (utime 2025-03-19-04:06:26)
+    (packageRef "C1206C912FCTACTU")
+    (pinAssignRef "ECS_18500220")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "C")
+    (property "description" "9100 pF +/-1% 500V Ceramic Capacitor X8G 1206 (3216 Metric)")
+    (property "Manufacturer_Name" "KEMET")
+    (property "Manufacturer_Part_Number" "C1206C912FCTACTU")
+    (property "Mouser_Part_Number" "80-C1206C912FCTACTU")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C1206C912FCTACTU?qs=Wj%2FVkw3K%252BMD6RpyN%252BnI%2F2Q%3D%3D")
+    (property "Arrow_Part_Number" "")
+    (property "Arrow_Price/Stock" "")
+    (property "Datasheet_Link" "https://content.kemet.com/datasheets/KEM_C1112_X8G_HV_HT_SMD.pdf")
+    (property "compAreaTopHeight" 1.75)
+)
+
+

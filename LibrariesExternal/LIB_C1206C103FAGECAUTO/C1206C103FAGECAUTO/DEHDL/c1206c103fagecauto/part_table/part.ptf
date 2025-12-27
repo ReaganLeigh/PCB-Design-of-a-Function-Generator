@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'C1206C103FAGECAUTO'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "KEMET", "C1206C103FAGECAUTO" (!) = "", "CAPC3216X100N", "Capacitor Chip Non-polarised", "", "", "10000 pF +/-1% 250V Ceramic Capacitor C0G, NP0 1206 (3216 Metric)", "https://search.kemet.com/component-documentation/download/specsheet/C1206C103FAGECAUTO", "1 mm"
+END_PART
+
+END.

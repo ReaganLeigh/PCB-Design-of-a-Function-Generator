@@ -1,0 +1,9 @@
+Manufacturer=Bourns
+PartNumber=3314J-2-103E
+PartCategory=Variable Resistor
+PackageCategory=Other
+PinCount=3
+Version=2.3
+Released=2019-12-16 12:40:39
+Downloaded=2025-03-19 03:35:52
+3D=Y

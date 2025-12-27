@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TNPW1206100KBEEN
+D 100 kOhms +/-0.1% 0.52W Chip Resistor 1206 (3216 Metric) Anti-Sulfur, Automotive AEC-Q200, Moisture Resistant Thin Film
+K
+F https://www.vishay.com/docs/28758/tnpw_e3.pdf
+$ENDCMP
+#
+#End Doc Library

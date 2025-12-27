@@ -1,0 +1,16 @@
+.3314J-2-103E :1 ;10k SMD Trimmer Potentiometer 0.25W Top Adjust Bourns 3314 Series
+"3314J2102E"
+*STM VR
+*NGS
+*PLB 1="CCW" 2="WIPER" 3="CW"
+*MXP 3
+*DFN 3314J-2-103E
+~!Mouser Part Number (652-3314J-2-103E)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Bourns/3314J-2-103E?qs=eZFUMUGMTB7dPQMBqmZxfA%3D%3D)
+~!Manufacturer_Name (Bourns)
+~!Manufacturer_Part_Number (3314J-2-103E)
+~!Link Datasheet (https://componentsearchengine.com/Datasheets/1/3314J-2-102E.pdf)
+~!Height (2.55mm)
+~!3D_Model (3314J-2-103E)
+"3314J-2-103E"
+1.1!U 2.1!U 3.1!U 
